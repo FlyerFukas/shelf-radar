@@ -14,7 +14,7 @@ Working, local tool.
 
 ## Access
 
-The source code is private. This project is commercial work.
+Source code: [FlyerFukas/rafradar-kod](https://github.com/FlyerFukas/rafradar-kod). Free for noncommercial use; commercial use requires a license.
 A live walkthrough, a demo on sample data or a licence can be arranged on request.
 
 - Portfolio: https://furkanakduman.vercel.app
