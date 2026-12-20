@@ -1,23 +1,17 @@
 # RafRadar
 
-A digital shelf audit for brands: how visible is a brand in e-commerce search results (Trendyol, N11)? It measures findability, rank, share of shelf and price consistency, and turns them into a dashboard, a report and an action list.
+<p align="center">
+  <a href="https://github.com/FlyerFukas/rafradar-kod"><img src=".github/kapak.png" alt="RafRadar: open the code repository" width="100%"></a>
+</p>
 
-## Problem
-Brands measure eye level on the physical shelf, but not the online shelf a shopper actually sees: the first 20 search results. A typical finding: people who search by brand name find the product, people who search by category do not.
+<p align="center"><b>How visible is a brand when people search online without typing its name?</b></p>
 
-## Result
-- Sample run: 24 searches, 1,222 listings, average organic share of shelf 4.1%.
-- Used in a trade marketing interview case.
+RafRadar runs category searches on Trendyol and N11, records every product it sees, and turns them into a dashboard, a report and a list of actions.
 
-## Status
-Working, local tool.
+In the sample run, with 24 searches and 1,222 listings, searching the brand name returned 72 of its products. Searching "multivitamin" returned 36 results and none from the brand.
 
-## Access
+![RafRadar dashboard](https://raw.githubusercontent.com/FlyerFukas/rafradar-kod/main/gorseller/pano.png)
 
-Source code: [FlyerFukas/rafradar-kod](https://github.com/FlyerFukas/rafradar-kod). Free for noncommercial use; commercial use requires a license.
-A live walkthrough, a demo on sample data or a licence can be arranged on request.
+**[Get the code and the setup guide →](https://github.com/FlyerFukas/rafradar-kod)**
 
-- Portfolio: https://furkanakduman.vercel.app
-- LinkedIn: https://www.linkedin.com/in/furkanakduman
-
-© 2026 Furkan Akduman. All rights reserved.
+Free for noncommercial use. Commercial use needs a licence, see the code repository.
