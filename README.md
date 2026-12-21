@@ -1,7 +1,7 @@
 # RafRadar
 
 <p align="center">
-  <a href="https://github.com/FlyerFukas/rafradar-kod"><img src=".github/kapak.png" alt="RafRadar: open the code repository" width="100%"></a>
+  <a href="https://github.com/FlyerFukas/rafradar-kod"><img src=".github/kapak.gif" alt="A brand search finds 72 of its products; a search for multivitamin finds none among 36 results" width="100%"></a>
 </p>
 
 <p align="center"><b>How visible is a brand when people search online without typing its name?</b></p>
